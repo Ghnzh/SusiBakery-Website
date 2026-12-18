@@ -1,0 +1,12 @@
+node_modules
+.next
+uploads/*
+!uploads/.gitkeep
+.env
+.env.*
+!.env.example
+.localdb
+backups
+shots
+*.tsbuildinfo
+next-env.d.ts
